@@ -1,3 +1,3 @@
-Welcome to the Airmail wiki!
+**## Welcome to the Airmail wiki!**
 
 Under construction.
